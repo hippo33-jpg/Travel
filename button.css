@@ -1,0 +1,19 @@
+/* Bouton principal */
+.btn-blue {
+    background: blue;
+    padding: 15px 20px;
+    border-radius: 4px;
+
+    color: white;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* Effet au survol */
+.btn-blue:hover {
+    background: darkblue;
+    transform: translateY(-2px);
+}

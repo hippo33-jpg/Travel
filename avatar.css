@@ -1,0 +1,10 @@
+/* Avatar */
+.avatar {
+    width: 120px;
+    height: 60px;
+}
+
+/* Image dans l’avatar */
+.avatar img {
+    width: 140px;
+}
